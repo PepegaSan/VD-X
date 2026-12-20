@@ -74,7 +74,7 @@ git push origin v1.0.0
 
 ## License
 
-- **VD-X** (source, scripts, docs): **MIT** — see [`LICENSE`](LICENSE).
+- **VD-X** (source, scripts, docs) — [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 - **`VirtualDesktopAccessor.dll`**: third-party **MIT**-licensed binary by **Ciantic**, bundled with its license text in [`third-party/VirtualDesktopAccessor/LICENSE.txt`](third-party/VirtualDesktopAccessor/LICENSE.txt). The installer ships both. Details: [`THIRD_PARTY.md`](THIRD_PARTY.md).
 
 ## Disclaimer
