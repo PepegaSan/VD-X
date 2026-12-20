@@ -4,7 +4,7 @@
 #define AppExe "VD-X.exe"
 #define PublishDir "..\publish"
 #ifndef AppVersion
-  #define AppVersion "1.0.3"
+  #define AppVersion "1.0.4"
 #endif
 
 [Setup]
