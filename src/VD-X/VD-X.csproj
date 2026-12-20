@@ -22,7 +22,11 @@
 
   <ItemGroup>
     <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
-    <None Include="..\..\VirtualDesktopAccessor.dll" Link="VirtualDesktopAccessor.dll" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Vda.TryLoad and the installer both require the DLL beside VD-X.exe. -->
+    <None Include="..\..\VirtualDesktopAccessor.dll" Link="VirtualDesktopAccessor.dll"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest"
+          ExcludeFromSingleFile="true" />
   </ItemGroup>
 
   <ItemGroup>
